@@ -1,0 +1,21 @@
+﻿# Các file do Visual Studio tự động tạo
+## Tệp người dùng cụ thể
+*.vspscc
+*.suo
+*.user
+*.schemas
+*.sln.docstates
+
+# Tệp do build
+[Bb]in/
+[Oo]bj/
+
+# File của Rider
+.idea/
+
+# File hệ thống
+[Tt]humbs.db
+*.orig
+
+
+appsettings.json
